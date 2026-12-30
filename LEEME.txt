@@ -1,0 +1,1 @@
+Ventas del panel, cifradas con la contraseña del admin. No editar ni borrar a mano.
