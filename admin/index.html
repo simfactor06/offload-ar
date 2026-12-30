@@ -492,6 +492,35 @@
     });
   }
 
+  // Achica la foto antes de subirla (máx. 1400px). Al redibujarla también se
+  // borran los datos ocultos del celular, como la ubicación GPS.
+  function prepareImage(file){
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        URL.revokeObjectURL(url);
+        const scale = Math.min(1, 1400 / Math.max(img.naturalWidth, img.naturalHeight));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+        canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        // PNG y WebP pueden venir sin fondo: se guardan como PNG para no perderlo
+        const keepAlpha = /png|webp/i.test(file.type);
+        canvas.toBlob(async blob => {
+          if(!blob){ reject(new Error('No pude procesar la foto. Probá con otra.')); return; }
+          try{ resolve({ base64: await fileToBase64(blob), ext: keepAlpha ? 'png' : 'jpg' }); }
+          catch(e){ reject(e); }
+        }, keepAlpha ? 'image/png' : 'image/jpeg', 0.84);
+      };
+      img.onerror = () => {
+        URL.revokeObjectURL(url);
+        reject(new Error('No pude abrir la foto. Guardala como JPG o PNG y probá de nuevo.'));
+      };
+      img.src = url;
+    });
+  }
+
   function slugify(str){
     return str.toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -660,8 +689,7 @@
       if(fileInput.files && fileInput.files[0]){
         setStatus(st, 'loading', 'Subiendo foto…');
         const file = fileInput.files[0];
-        const base64 = await fileToBase64(file);
-        const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
+        const { base64, ext } = await prepareImage(file);
         const filename = `${Date.now()}-${slugify(name)}.${ext}`;
         imagePath = `images/${filename}`;
         await ghPutFile(imagePath, base64, null, `Sube foto de ${name}`);
@@ -672,8 +700,7 @@
       if(fileInputBack.files && fileInputBack.files[0]){
         setStatus(st, 'loading', 'Subiendo foto de espalda…');
         const file = fileInputBack.files[0];
-        const base64 = await fileToBase64(file);
-        const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
+        const { base64, ext } = await prepareImage(file);
         const filename = `${Date.now()}-${slugify(name)}-espalda.${ext}`;
         imageBackPath = `images/${filename}`;
         await ghPutFile(imageBackPath, base64, null, `Sube foto de espalda de ${name}`);
@@ -684,8 +711,7 @@
       if(fileInputExtra.files && fileInputExtra.files[0]){
         setStatus(st, 'loading', 'Subiendo foto extra…');
         const file = fileInputExtra.files[0];
-        const base64 = await fileToBase64(file);
-        const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
+        const { base64, ext } = await prepareImage(file);
         const filename = `${Date.now()}-${slugify(name)}-extra.${ext}`;
         imageExtraPath = `images/${filename}`;
         await ghPutFile(imageExtraPath, base64, null, `Sube foto extra de ${name}`);
