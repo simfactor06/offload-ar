@@ -42,12 +42,16 @@
     ],
     "notes": "Versión oficial de la camiseta de los Crusaders, con escudo y sponsors bordados. Incluye vista de espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/crusaders-02.jpg",
     "imageBack": "assets/crusaders-02-espalda.jpg",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "L": 1,
+      "XL": 1
+    }
   },
   {
     "id": "highlanders-01",
@@ -92,12 +96,15 @@
     ],
     "notes": "Versión oficial de los Highlanders, escudo bordado. Incluye vista de frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/highlanders-02.jpg",
     "imageBack": "assets/highlanders-02-espalda.jpg",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "XXL": 1
+    }
   },
   {
     "id": "chiefs-01",
@@ -482,7 +489,10 @@
     "fitContain": false,
     "image": "assets/allblacks-alt.jpg",
     "imageBack": "",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "S": 1
+    }
   },
   {
     "id": "allblacks-match26",
@@ -502,14 +512,19 @@
     ],
     "notes": "Camiseta titular de los All Blacks, temporada 2026.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "featured": true,
     "salePrice": "",
     "badge": "",
     "fitContain": false,
     "image": "assets/allblacks-match26.jpg",
     "imageBack": "",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "XL": 1,
+      "M": 1,
+      "S": 1
+    }
   },
   {
     "id": "springboks-match",
