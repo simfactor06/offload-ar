@@ -430,12 +430,15 @@
     ],
     "notes": "Camiseta titular de la selección de Inglaterra, temporada 2026.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/england-match26.jpg",
     "imageBack": "",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "S": 1
+    }
   },
   {
     "id": "england-gym",
@@ -551,7 +554,10 @@
     "fitContain": false,
     "image": "assets/springboks-match.jpg",
     "imageBack": "",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "S": 4
+    }
   },
   {
     "id": "springboks-alt",
@@ -571,12 +577,15 @@
     ],
     "notes": "Camiseta alternativa de los Springboks.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/springboks-alt.jpg",
     "imageBack": "",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "S": 1
+    }
   },
   {
     "id": "wallabies-gym",
@@ -675,14 +684,17 @@
     ],
     "notes": "Remera de entrenamiento de Harlequins. Incluye frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "featured": false,
     "salePrice": "",
     "badge": "",
     "fitContain": false,
     "image": "assets/harlequins-gym.jpg",
     "imageBack": "assets/harlequins-gym-espalda.jpg",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "L": 1
+    }
   },
   {
     "id": "harlequins-match",
@@ -752,14 +764,17 @@
     ],
     "notes": "Remera de entrenamiento del Stade Toulousain.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "featured": false,
     "salePrice": "",
     "badge": "",
     "fitContain": false,
     "image": "assets/toulouse-entreno.jpg",
     "imageBack": "",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "L": 1
+    }
   },
   {
     "id": "toulouse-match26",
@@ -779,14 +794,18 @@
     ],
     "notes": "Camiseta titular del Stade Toulousain, temporada 2026. Incluye frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "featured": true,
     "salePrice": "",
     "badge": "",
     "fitContain": false,
     "image": "assets/toulouse-match26.jpg",
     "imageBack": "assets/toulouse-match26-espalda.jpg",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "L": 1,
+      "XL": 1
+    }
   },
   {
     "id": "munster-titular",
@@ -1633,13 +1652,16 @@
     ],
     "notes": "Camiseta alternativa de la selección de Francia. Incluye frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "fitContain": false,
     "image": "assets/francia-alternativa.jpg",
     "imageBack": "assets/francia-alternativa-detras.jpg",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "S": 1
+    }
   },
   {
     "id": "francia-match25",
