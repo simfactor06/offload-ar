@@ -50,7 +50,8 @@
     "salePrice": "",
     "stock": {
       "L": 1,
-      "XL": 1
+      "XL": 1,
+      "M": 1
     }
   },
   {
@@ -198,15 +199,18 @@
       "partido"
     ],
     "notes": "Camiseta titular de los Hurricanes (Wellington, Nueva Zelanda). Incluye frente y espalda.",
-    "available": false,
-    "immediate": false,
+    "available": true,
+    "immediate": true,
     "featured": false,
     "salePrice": "",
     "badge": "",
     "fitContain": false,
     "image": "assets/hurricanes-01.jpg",
     "imageBack": "assets/hurricanes-01-espalda.jpg",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "M": 1
+    }
   },
   {
     "id": "hurricanes-02",
@@ -226,12 +230,15 @@
     ],
     "notes": "Versión alternativa de los Hurricanes. Incluye frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/hurricanes-02.jpg",
     "imageBack": "assets/hurricanes-02-espalda.jpg",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "M": 1
+    }
   },
   {
     "id": "irlanda-alt",
@@ -1572,14 +1579,18 @@
     ],
     "notes": "Camiseta titular de la selección de Francia, marca Le Coq Sportif.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "featured": true,
     "salePrice": "",
     "badge": "",
     "fitContain": true,
     "image": "assets/IMG_2394-removebg-preview.png",
     "imageBack": "",
-    "imageExtra": ""
+    "imageExtra": "",
+    "stock": {
+      "M": 1,
+      "S": 1
+    }
   },
   {
     "id": "irlanda-blanca",
@@ -1660,7 +1671,8 @@
     "featured": false,
     "salePrice": "",
     "stock": {
-      "S": 1
+      "S": 1,
+      "M": 1
     }
   },
   {
