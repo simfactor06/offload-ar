@@ -150,12 +150,15 @@
     ],
     "notes": "Versión alternativa de los Chiefs. Incluye vista de frente y espalda.",
     "available": true,
-    "immediate": false,
+    "immediate": true,
     "badge": "",
     "image": "assets/chiefs-02.jpg",
     "imageBack": "assets/chiefs-02-espalda.jpg",
     "featured": false,
-    "salePrice": ""
+    "salePrice": "",
+    "stock": {
+      "L": 1
+    }
   },
   {
     "id": "blues-01",
